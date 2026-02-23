@@ -1,5 +1,7 @@
 # EcomPdFrontendV02
 
+Este proyecto ha sido generado usando angular en la versión 21.1.4 de angular
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.4.
 
 ## Development server
