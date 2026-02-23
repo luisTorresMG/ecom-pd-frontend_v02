@@ -8,7 +8,9 @@ import { Routes, RouterModule } from '@angular/router';
 
 import { BrokerComponent } from './broker.component';
 import { LoginComponent } from './components/login';
-
+import { LoginRemoteComponent } from './components/login/login-remote.component';
+import { LoginEpsComponent } from './components/login-eps/login-eps.component';
+import { WelcomeComponent } from '@shared/components/soat/generic/welcome/welcome.component';
 
 
 // import { MaintenanceSuspensionPeriodsComponent } from './components/maintenance-suspension-periods/maintenance-suspension-periods.component';
