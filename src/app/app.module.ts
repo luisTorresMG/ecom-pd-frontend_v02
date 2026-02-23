@@ -1,7 +1,6 @@
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
 import { AppRoutingModule } from './app-routing.module';
-// import { AppRoutingModule } from './app-routing-module'
 import { AppComponent } from './app.component';
 import { HttpClientModule, HTTP_INTERCEPTORS } from '@angular/common/http';
 import { LogoutDialogComponent } from './shared/logout/component/logout-dialog.component';
@@ -26,13 +25,13 @@ import { ThemeService } from 'ng2-charts';
 import { MenuGeneralComponent } from './shared/components/menu-general/menu-general.component';
 import { AuthInterceptor } from '@root/shared/interceptors/auth.interceptor';
 
-import { SessionService } from '@root/layout/soat/shared/services/session.service';
+// import { SessionService } from '@root/layout/soat/shared/services/session.service';
 import { SessionStorageService } from './shared/services/storage/storage-service';
 import { RedirectUrlComponent } from './layout/redirect-url/redirect-url.component';
 import { DragDropModule } from '@angular/cdk/drag-drop';
-import { RegistSiniestroSoatComponent } from './siniestro/component/regist-siniestro-soat/regist-siniestro-soat.component';
+// import { RegistSiniestroSoatComponent } from './siniestro/component/regist-siniestro-soat/regist-siniestro-soat.component';
 import { NgxCaptchaModule } from 'ngx-captcha';
-import { ScreenSplashComponent } from './shared/components/screen-splash/screen-splash.component';
+// import { ScreenSplashComponent } from './shared/components/screen-splash/screen-splash.component';
 import { ServiceWorkerModule } from '@angular/service-worker';
 
 @NgModule({
@@ -42,8 +41,8 @@ import { ServiceWorkerModule } from '@angular/service-worker';
     ChatBotComponent,
     MenuGeneralComponent,
     RedirectUrlComponent,
-    RegistSiniestroSoatComponent,
-    ScreenSplashComponent,
+    // RegistSiniestroSoatComponent,
+    // ScreenSplashComponent,
   ],
   imports: [
     BrowserModule,
@@ -76,7 +75,7 @@ import { ServiceWorkerModule } from '@angular/service-worker';
     VehiculoService,
     CookieService,
     ChatBotService,
-    SessionService,
+    // SessionService,
     SessionStorageService,
     {
       provide: HTTP_INTERCEPTORS,

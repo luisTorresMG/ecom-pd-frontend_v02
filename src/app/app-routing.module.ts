@@ -14,12 +14,12 @@ const routes: Routes = [
     path: 'client',
     redirectTo: 'soat',
   },
-  {
-    path: 'extranet',
-    loadChildren: () =>
-      import('./layout/broker/broker.module').then((m) => m.BrokerModule),
-    canActivate: [RedirectLoginGuard],
-  },
+  // {
+  //   path: 'extranet',
+  //   loadChildren: () =>
+  //     import('./layout/broker/broker.module').then((m) => m.BrokerModule),
+  //   canActivate: [RedirectLoginGuard],
+  // },
   // {
   //   path: 'backoffice',
   //   loadChildren: () =>

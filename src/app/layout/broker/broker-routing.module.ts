@@ -488,48 +488,48 @@ const broutes: Routes = [
             },
             // KUNTUR 20190812
             { path: 'quotation', component: QuotationComponent },
-            {
-                path: 'sctr',
-                loadChildren: () =>
-                    import('./components/quote/pd-sctr/pd-sctr.module').then(
-                        (m) => m.PdSctrModule
-                    ),
-            },
-            {
-                path: 'accidentes-personales',
-                loadChildren: () =>
-                    import(
-                        './components/quote/acc-personales/acc-personales.module'
-                    ).then((m) => m.AccPersonalesModule),
-            },
-            {
-                path: 'desgravamen-devolucion',
-                loadChildren: () =>
-                    import(
-                        './components/quote/desgravamen-devolucion/desgravamen-devolucion.module'
-                    ).then((m) => m.DesgravamenDevolucionModule),
-            },
-            {
-                path: 'vida-grupo',
-                loadChildren: () =>
-                    import(
-                        './components/quote/acc-personales/acc-personales.module'
-                    ).then((m) => m.AccPersonalesModule),
-            },
-            {
-                path: 'desgravamen',
-                loadChildren: () =>
-                    import('../desgravamen/desgravamen.module').then(
-                        (m) => m.DesgravamenModule
-                    ),
-            },
-            {
-                path: 'vida-inversion',
-                loadChildren: () =>
-                    import('../vida-inversion/vida-inversion.module').then(
-                        (m) => m.VidaInversionModule
-                    ),
-            },
+            // {
+            //     path: 'sctr',
+            //     loadChildren: () =>
+            //         import('./components/quote/pd-sctr/pd-sctr.module').then(
+            //             (m) => m.PdSctrModule
+            //         ),
+            // },
+            // {
+            //     path: 'accidentes-personales',
+            //     loadChildren: () =>
+            //         import(
+            //             './components/quote/acc-personales/acc-personales.module'
+            //         ).then((m) => m.AccPersonalesModule),
+            // },
+            // {
+            //     path: 'desgravamen-devolucion',
+            //     loadChildren: () =>
+            //         import(
+            //             './components/quote/desgravamen-devolucion/desgravamen-devolucion.module'
+            //         ).then((m) => m.DesgravamenDevolucionModule),
+            // },
+            // {
+            //     path: 'vida-grupo',
+            //     loadChildren: () =>
+            //         import(
+            //             './components/quote/acc-personales/acc-personales.module'
+            //         ).then((m) => m.AccPersonalesModule),
+            // },
+            // {
+            //     path: 'desgravamen',
+            //     loadChildren: () =>
+            //         import('../desgravamen/desgravamen.module').then(
+            //             (m) => m.DesgravamenModule
+            //         ),
+            // },
+            // {
+            //     path: 'vida-inversion',
+            //     loadChildren: () =>
+            //         import('../vida-inversion/vida-inversion.module').then(
+            //             (m) => m.VidaInversionModule
+            //         ),
+            // },
             { path: 'request-status', component: RequestStatusComponent },
             { path: 'transaction-report', component: TransactionReportComponent },
             { path: 'insured-report', component: InsuredReportComponent },
@@ -891,13 +891,13 @@ const broutes: Routes = [
                 component: RequestReporteSucaveComponent,
             },
             { path: 'request-reporte-sucave-error', component: SucaveErrorComponent },
-            {
-                path: 'gestion-creditos',
-                loadChildren: () =>
-                    import('./components/gestion-creditos/gestion-creditos.module').then(
-                        (m) => m.GestionCreditosModule
-                    ),
-            },
+            // {
+            //     path: 'gestion-creditos',
+            //     loadChildren: () =>
+            //         import('./components/gestion-creditos/gestion-creditos.module').then(
+            //             (m) => m.GestionCreditosModule
+            //         ),
+            // },
             // rentas
             { path: 'devoluciones-odinarias-rentas', component: DevolucionesOdinariasRentasComponent },
             { path: 'devoluciones-odinarias-rentas-detalle/:SCODE', component: DevolucionesOdinariasRentasDetalleComponent },
